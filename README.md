@@ -12,7 +12,7 @@
 Firmware configurations, slicer profiles, build history, and original photography from a collection of heavily modified and custom-built 3D printers.
 
 <strong>Quick navigation:</strong><br>
-[Explore the Builds](#featured-machines) | [Configuration Library](#configuration-library) | [Usage Warnings](#before-using-a-configuration) | [License & Attribution](#license--attribution)
+[Explore the Builds](#featured-machines) | [Configuration Library](#configuration-library) | [Usage Warnings](#before-using-a-configuration) | [License](#license)
 
 </div>
 
@@ -140,14 +140,6 @@ At minimum, verify:
 - Stepper currents, microsteps, rotation distances, and gearing
 - Probe offsets, safe Z movement, and emergency shutdown behavior
 
-## License & attribution
+## License
 
-This repository is licensed under the **[Creative Commons Attribution 4.0 International License](LICENSE)**.
-
-You may copy, redistribute, remix, transform, and build upon this work—including for commercial use—as long as you provide appropriate credit, link to the license, and clearly indicate whether you made changes.
-
-Suggested attribution:
-
-> **3D Printer Projects** by [AloeVeraZ](https://github.com/AloeVeraZ), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes were made to the original material.
-
-If you redistribute the work unchanged, remove the final sentence. Third-party projects, trademarks, and linked resources remain the property of their respective owners.
+This repository is available under the [Creative Commons Attribution 4.0 International License](LICENSE). Third-party projects, trademarks, and linked resources remain under their own terms.
