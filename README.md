@@ -1,6 +1,6 @@
 <div align="center">
 
-# 3D Printer Lab
+# 3D Printer Showcase
 
 ### Custom machines · tuned firmware · documented builds
 
