@@ -42,7 +42,7 @@ Unlike speed-focused builds that compromise surface finish, the ZeroG Hydra was 
 The CoreXY kinematic layout keeps both primary stepper motors stationary on the rear frame, significantly reducing moving carriage inertia along the Y axis. Belt tensioning paths are symmetrically balanced to ensure orthogonal travel across the entire envelope.
 
 <div align="center">
-  <img src="images/corexy-assembly.jpg" alt="ZeroG Hydra CoreXY assembly" width="700">
+  <picture><img src="images/corexy-assembly.jpg" alt="ZeroG Hydra CoreXY assembly" width="700"></picture>
 </div>
 
 ## 3-Point Floating Bed Tramming
@@ -57,7 +57,7 @@ Located directly beneath the heated bed, the ventilated lower compartment houses
 
 | Left Electronics Bay | Right Electronics Bay |
 | :---: | :---: |
-| <img src="images/electronics-bay-left.jpg" alt="Left side of the ZeroG electronics bay" width="100%"> | <img src="images/electronics-bay-right.jpg" alt="Right side of the ZeroG electronics bay" width="100%"> |
+| <picture><img src="images/electronics-bay-left.jpg" alt="Left side of the ZeroG electronics bay" width="100%"></picture> | <picture><img src="images/electronics-bay-right.jpg" alt="Right side of the ZeroG electronics bay" width="100%"></picture> |
 
 </div>
 
@@ -72,7 +72,7 @@ The toolhead is based on the [Filametrix](https://github.com/sorted01/Filametrix
 
 | Toolhead Physical Build | Toolhead CAD Model |
 | :---: | :---: |
-| <img src="images/toolhead-photo.jpg" alt="ZeroG toolhead" width="100%"> | <img src="images/toolhead-render.jpg" alt="ZeroG toolhead CAD render" width="100%"> |
+| <picture><img src="images/toolhead-photo.jpg" alt="ZeroG toolhead" width="100%"></picture> | <picture><img src="images/toolhead-render.jpg" alt="ZeroG toolhead CAD render" width="100%"></picture> |
 
 </div>
 
@@ -88,6 +88,6 @@ The toolhead is based on the [Filametrix](https://github.com/sorted01/Filametrix
 
 | Sensor CAD Layout | Installed Sensor Array |
 | :---: | :---: |
-| <img src="images/toolhead-sensor-render.jpg" alt="ZeroG toolhead sensor render" width="100%"> | <img src="images/toolhead-sensor-photo.jpg" alt="ZeroG toolhead sensor" width="100%"> |
+| <picture><img src="images/toolhead-sensor-render.jpg" alt="ZeroG toolhead sensor render" width="100%"></picture> | <picture><img src="images/toolhead-sensor-photo.jpg" alt="ZeroG toolhead sensor" width="100%"></picture> |
 
 </div>

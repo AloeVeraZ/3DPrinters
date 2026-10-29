@@ -11,8 +11,8 @@
 [![Parent](https://img.shields.io/badge/Lab-3D_Printer_Lab-111111?style=flat-square)](../)
 
 <p align="center">
-  <img src="images/cover-front.jpg" alt="Delta 3D printer front view" width="49%">
-  <img src="images/cover-side.jpg" alt="Delta 3D printer side view" width="49%">
+  <picture><img src="images/cover-front.jpg" alt="Delta 3D printer front view" width="49%"></picture>
+  <picture><img src="images/cover-side.jpg" alt="Delta 3D printer side view" width="49%"></picture>
 </p>
 
 An experimental high-speed delta 3D printer built on a modified TEVO Little Monster chassis featuring three generations of custom lightweight toolheads.
@@ -46,8 +46,8 @@ Built during the summer of 2023, this machine explored the limits of non-planar 
 The initial version prioritized minimum moving mass by employing a long Bowden tube and a 5015 blower fan.
 
 <p align="center">
-  <img src="images/effector-v1-render.jpg" alt="Effector V1 CAD render" width="49%">
-  <img src="images/effector-v1-alt-render.jpg" alt="Alternate Effector V1 CAD render" width="49%">
+  <picture><img src="images/effector-v1-render.jpg" alt="Effector V1 CAD render" width="49%"></picture>
+  <picture><img src="images/effector-v1-alt-render.jpg" alt="Alternate Effector V1 CAD render" width="49%"></picture>
 </p>
 
 - **Limitation:** Bowden tube friction caused excessive hysteresis and retraction lag. Curved ducting restricted airflow from the 5015 fan.
@@ -59,8 +59,8 @@ The initial version prioritized minimum moving mass by employing a long Bowden t
 Integrated a high-flow direct-drive extruder, high-wattage melt zone, and auto bed-leveling probe mount directly into the effector frame.
 
 <p align="center">
-  <img src="images/effector-v2-render.jpg" alt="Effector V2 CAD render" width="49%">
-  <img src="images/effector-v2-assembly.jpg" alt="Effector V2 assembly" width="49%">
+  <picture><img src="images/effector-v2-render.jpg" alt="Effector V2 CAD render" width="49%"></picture>
+  <picture><img src="images/effector-v2-assembly.jpg" alt="Effector V2 assembly" width="49%"></picture>
 </p>
 
 - **Limitation:** Offset bed probe suffered from tilt errors during calibration. Airflow was insufficiently focused at the nozzle orifice.
@@ -76,8 +76,8 @@ Inverted the hotend mounting to lower the center of gravity and integrated preci
 Moving the part-cooling blower off the effector entirely eliminated reciprocating toolhead mass. A high-pressure CPAP blower mounted to the upper frame delivers high-velocity air through a flexible silicone hose directly into the toolhead nozzles.
 
 <p align="center">
-  <img src="images/effector-photo.jpg" alt="Delta effector" width="49%">
-  <img src="images/printer-photo.jpg" alt="Delta printer and CPAP cooling system" width="49%">
+  <picture><img src="images/effector-photo.jpg" alt="Delta effector" width="49%"></picture>
+  <picture><img src="images/printer-photo.jpg" alt="Delta printer and CPAP cooling system" width="49%"></picture>
 </p>
 
 ## Closed-Loop Stepper Motors

@@ -17,9 +17,9 @@ Firmware configurations, slicer profiles, build history, and original photograph
 </div>
 
 <p align="center">
-  <img src="ZeroG/images/cover.jpg" alt="ZeroG Hydra" width="32%">
-  <img src="Delta/images/cover-front.jpg" alt="Delta 3D Printer" width="32%">
-  <img src="Voron%20V0.2990/images/cover.jpg" alt="Voron V0.2990" width="32%">
+  <picture><img src="ZeroG/images/cover.jpg" alt="ZeroG Hydra" width="32%"></picture>
+  <picture><img src="Delta/images/cover-front.jpg" alt="Delta 3D Printer" width="32%"></picture>
+  <picture><img src="Voron%20V0.2990/images/cover.jpg" alt="Voron V0.2990" width="32%"></picture>
 </p>
 
 ---
@@ -29,7 +29,7 @@ Firmware configurations, slicer profiles, build history, and original photograph
 <table>
   <tr>
     <td width="42%">
-      <img src="ZeroG/images/cover.jpg" alt="ZeroG Hydra">
+      <picture><img src="ZeroG/images/cover.jpg" alt="ZeroG Hydra"></picture>
     </td>
     <td width="58%" valign="top">
       <h3>ZeroG Hydra</h3>
@@ -61,7 +61,7 @@ Firmware configurations, slicer profiles, build history, and original photograph
       <p><strong><a href="Delta/">Build story + gallery →</a></strong> &nbsp; <strong><a href="Delta/code/">Configuration files →</a></strong></p>
     </td>
     <td width="42%">
-      <img src="Delta/images/cover-front.jpg" alt="Delta 3D Printer">
+      <picture><img src="Delta/images/cover-front.jpg" alt="Delta 3D Printer"></picture>
     </td>
   </tr>
 </table>
@@ -69,7 +69,7 @@ Firmware configurations, slicer profiles, build history, and original photograph
 <table>
   <tr>
     <td width="42%">
-      <img src="Voron%20V0.2990/images/cover.jpg" alt="Voron V0.2990">
+      <picture><img src="Voron%20V0.2990/images/cover.jpg" alt="Voron V0.2990"></picture>
     </td>
     <td width="58%" valign="top">
       <h3>Voron V0.2990</h3>

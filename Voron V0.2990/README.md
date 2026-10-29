@@ -43,7 +43,7 @@ Sourced from raw components according to the Voron design manual, V0.2990 was ex
 To support high travel speeds without volumetric starvation, a custom direct-drive toolhead was engineered with an enlarged melt zone hotend and high-torque geared extruder. The assembly increases filament grip and thermal transfer while maintaining low moving mass.
 
 <div align="center">
-  <img src="images/custom-toolhead-render.jpg" alt="Custom Voron toolhead CAD render" width="700">
+  <picture><img src="images/custom-toolhead-render.jpg" alt="Custom Voron toolhead CAD render" width="700"></picture>
 </div>
 
 ## Auxiliary Cooling Fan
@@ -51,7 +51,7 @@ To support high travel speeds without volumetric starvation, a custom direct-dri
 A high-output 12032 grille fan mounted adjacent to the bed provides supplementary cross-flow part cooling for high-speed overhangs without burdening the gantry with heavy blower fans.
 
 <div align="center">
-  <img src="images/auxiliary-cooling.jpg" alt="Voron auxiliary cooling fan" width="700">
+  <picture><img src="images/auxiliary-cooling.jpg" alt="Voron auxiliary cooling fan" width="700"></picture>
 </div>
 
 ## Active Carbon Filter
@@ -59,7 +59,7 @@ A high-output 12032 grille fan mounted adjacent to the bed provides supplementar
 An onboard Nevermore-style chamber circulation system pulls internal air through activated carbon pellets using a 5015 blower, capturing styrene and VOC emissions when printing ABS/ASA filaments.
 
 <div align="center">
-  <img src="images/carbon-filter.jpg" alt="Voron active carbon filter" width="700">
+  <picture><img src="images/carbon-filter.jpg" alt="Voron active carbon filter" width="700"></picture>
 </div>
 
 ## Sensors & Monitoring
@@ -74,7 +74,7 @@ An onboard Nevermore-style chamber circulation system pulls internal air through
 
 | Chamber Temperature Sensor | Camera Mount & AI Integration | Filament Runout Sensor |
 | :---: | :---: | :---: |
-| <img src="images/chamber-sensor.jpg" alt="Voron chamber temperature sensor" width="100%"> | <img src="images/camera-mount.jpg" alt="Voron camera mount" width="100%"> | <img src="images/filament-runout-sensor.jpg" alt="Voron filament runout sensor" width="100%"> |
+| <picture><img src="images/chamber-sensor.jpg" alt="Voron chamber temperature sensor" width="100%"></picture> | <picture><img src="images/camera-mount.jpg" alt="Voron camera mount" width="100%"></picture> | <picture><img src="images/filament-runout-sensor.jpg" alt="Voron filament runout sensor" width="100%"></picture> |
 
 </div>
 
@@ -88,7 +88,7 @@ An onboard Nevermore-style chamber circulation system pulls internal air through
 
 | RGB Panel Design | Assembled RGB Panel | Mini12864 Display Mount |
 | :---: | :---: | :---: |
-| <img src="images/rgb-panel-design.jpg" alt="Voron RGB panel design" width="100%"> | <img src="images/rgb-panel.jpg" alt="Voron RGB panel" width="100%"> | <img src="images/screen-mount.jpg" alt="Voron Mini12864 screen mount" width="100%"> |
+| <picture><img src="images/rgb-panel-design.jpg" alt="Voron RGB panel design" width="100%"></picture> | <picture><img src="images/rgb-panel.jpg" alt="Voron RGB panel" width="100%"></picture> | <picture><img src="images/screen-mount.jpg" alt="Voron Mini12864 screen mount" width="100%"></picture> |
 
 </div>
 
@@ -100,6 +100,6 @@ A custom rear-extrusion DIN rail bracket secures non-standard motherboards and s
 
 | DIN Rail CAD Render | Electronics Bay Layout | Hinged Rear Service Door |
 | :---: | :---: | :---: |
-| <img src="images/din-rail-render.jpg" alt="Voron DIN rail mount render" width="100%"> | <img src="images/electronics-bay.jpg" alt="Voron electronics bay" width="100%"> | <img src="images/back-door.jpg" alt="Voron electronics bay back door" width="100%"> |
+| <picture><img src="images/din-rail-render.jpg" alt="Voron DIN rail mount render" width="100%"></picture> | <picture><img src="images/electronics-bay.jpg" alt="Voron electronics bay" width="100%"></picture> | <picture><img src="images/back-door.jpg" alt="Voron electronics bay back door" width="100%"></picture> |
 
 </div>
